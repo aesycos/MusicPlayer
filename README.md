@@ -2,6 +2,8 @@
 
 MusicPlayer is an experimental desktop player and local music-library manager written in C++ with Qt Widgets. It was started in 2019 and uses Qt Multimedia for playback, TagLib for reading audio-file metadata, and SQLite for the library catalog.
 
+**Design direction:** The original concept was an Apple Music-inspired desktop music library and player. The mockups (which label the application “muse”) show a dark interface, library and playlist sidebar, genre/artist/album browsers, a track list, and a persistent now-playing area with artwork. This is an intended visual direction for local music playback, not an implementation of the Apple Music streaming service.
+
 **Status:** unfinished prototype. The last source update reviewed for this documentation was [October 30, 2019](https://github.com/aesycos/MusicPlayer/commit/2c723ca9fff0889c3d453ce8c706f8cbbe8145eb). The source contains known integration problems; it is not a ready-to-install player.
 
 ## What the project contains
